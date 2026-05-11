@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F4F1E8"/>
+      <stop offset="100%" stop-color="#FAFAF7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg3)"/>
+
+  <!-- Decorative hex grid background -->
+  <g opacity="0.08" stroke="#1B3A5C" fill="none" stroke-width="1">
+    <path d="M150 100 L194 126 L194 178 L150 204 L106 178 L106 126 Z"/>
+    <path d="M250 150 L294 176 L294 228 L250 254 L206 228 L206 176 Z"/>
+    <path d="M350 100 L394 126 L394 178 L350 204 L306 178 L306 126 Z"/>
+    <path d="M1000 600 L1044 626 L1044 678 L1000 704 L956 678 L956 626 Z"/>
+    <path d="M1100 650 L1144 676 L1144 728 L1100 754 L1056 728 L1056 676 Z"/>
+  </g>
+
+  <!-- Connection lines (network/cooperative) -->
+  <g stroke="#1B3A5C" stroke-width="1.5" fill="none" opacity="0.3">
+    <line x1="300" y1="400" x2="500" y2="350"/>
+    <line x1="500" y1="350" x2="700" y2="400"/>
+    <line x1="700" y1="400" x2="900" y2="350"/>
+    <line x1="500" y1="350" x2="600" y2="500"/>
+    <line x1="700" y1="400" x2="600" y2="500"/>
+    <line x1="300" y1="400" x2="400" y2="500"/>
+    <line x1="900" y1="350" x2="800" y2="500"/>
+    <line x1="400" y1="500" x2="600" y2="500"/>
+    <line x1="600" y1="500" x2="800" y2="500"/>
+  </g>
+
+  <!-- 8 person nodes (8 cooperators) -->
+  <g>
+    <!-- Person 1 -->
+    <g transform="translate(300, 400)">
+      <circle r="36" fill="#1B3A5C"/>
+      <circle cy="-10" r="12" fill="#FAFAF7"/>
+      <path d="M -16 8 Q 0 -2 16 8 L 16 22 L -16 22 Z" fill="#FAFAF7"/>
+    </g>
+    <!-- Person 2 -->
+    <g transform="translate(500, 350)">
+      <circle r="40" fill="#F39200"/>
+      <circle cy="-12" r="14" fill="#FAFAF7"/>
+      <path d="M -18 10 Q 0 -2 18 10 L 18 26 L -18 26 Z" fill="#FAFAF7"/>
+    </g>
+    <!-- Person 3 -->
+    <g transform="translate(700, 400)">
+      <circle r="36" fill="#8BC34A"/>
+      <circle cy="-10" r="12" fill="#FAFAF7"/>
+      <path d="M -16 8 Q 0 -2 16 8 L 16 22 L -16 22 Z" fill="#FAFAF7"/>
+    </g>
+    <!-- Person 4 -->
+    <g transform="translate(900, 350)">
+      <circle r="36" fill="#1B3A5C"/>
+      <circle cy="-10" r="12" fill="#FAFAF7"/>
+      <path d="M -16 8 Q 0 -2 16 8 L 16 22 L -16 22 Z" fill="#FAFAF7"/>
+    </g>
+    <!-- Person 5 -->
+    <g transform="translate(400, 500)">
+      <circle r="32" fill="#4FC3F7"/>
+      <circle cy="-9" r="11" fill="#FAFAF7"/>
+      <path d="M -14 7 Q 0 -2 14 7 L 14 20 L -14 20 Z" fill="#FAFAF7"/>
+    </g>
+    <!-- Person 6 -->
+    <g transform="translate(600, 500)">
+      <circle r="36" fill="#1B3A5C"/>
+      <circle cy="-10" r="12" fill="#FAFAF7"/>
+      <path d="M -16 8 Q 0 -2 16 8 L 16 22 L -16 22 Z" fill="#FAFAF7"/>
+    </g>
+    <!-- Person 7 -->
+    <g transform="translate(800, 500)">
+      <circle r="32" fill="#F39200"/>
+      <circle cy="-9" r="11" fill="#FAFAF7"/>
+      <path d="M -14 7 Q 0 -2 14 7 L 14 20 L -14 20 Z" fill="#FAFAF7"/>
+    </g>
+    <!-- Person 8 (smaller, in back) -->
+    <g transform="translate(550, 280)">
+      <circle r="28" fill="#8BC34A" opacity="0.9"/>
+      <circle cy="-8" r="10" fill="#FAFAF7"/>
+      <path d="M -12 7 Q 0 -2 12 7 L 12 18 L -12 18 Z" fill="#FAFAF7"/>
+    </g>
+  </g>
+
+  <!-- Central energy hexagon (shared resource) -->
+  <g transform="translate(600, 380)" opacity="0.9">
+    <path d="M0 -60 L52 -30 L52 30 L0 60 L-52 30 L-52 -30 Z" fill="none" stroke="#F39200" stroke-width="3" stroke-dasharray="4 4"/>
+  </g>
+</svg>

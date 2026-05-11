@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1B3A5C"/>
+      <stop offset="50%" stop-color="#2A4F7A"/>
+      <stop offset="100%" stop-color="#F39200" stop-opacity="0.4"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F2640"/>
+      <stop offset="100%" stop-color="#1B3A5C"/>
+    </linearGradient>
+    <linearGradient id="panelGlare" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4FC3F7" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#4FC3F7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="cells" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="url(#panel)"/>
+      <line x1="0" y1="0" x2="40" y2="0" stroke="#0A1A2E" stroke-width="1"/>
+      <line x1="0" y1="20" x2="40" y2="20" stroke="#0A1A2E" stroke-width="0.5"/>
+      <line x1="0" y1="0" x2="0" y2="40" stroke="#0A1A2E" stroke-width="1"/>
+      <line x1="20" y1="0" x2="20" y2="40" stroke="#0A1A2E" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+
+  <!-- Sun glow -->
+  <circle cx="1300" cy="200" r="120" fill="#F39200" opacity="0.35"/>
+  <circle cx="1300" cy="200" r="60" fill="#F39200" opacity="0.6"/>
+
+  <!-- Distant hills -->
+  <path d="M0 720 L200 680 L400 700 L600 670 L800 690 L1000 660 L1200 680 L1400 670 L1600 690 L1600 1000 L0 1000 Z" fill="#0F2640" opacity="0.6"/>
+
+  <!-- Ground -->
+  <rect y="780" width="1600" height="220" fill="#0A1A2E"/>
+
+  <!-- Solar panel array - perspective rows -->
+  <g transform="translate(0, 750)">
+    <!-- Row back -->
+    <g transform="skewX(-15)">
+      <rect x="200" y="0" width="280" height="80" fill="url(#cells)" opacity="0.7"/>
+      <rect x="500" y="0" width="280" height="80" fill="url(#cells)" opacity="0.7"/>
+      <rect x="800" y="0" width="280" height="80" fill="url(#cells)" opacity="0.7"/>
+      <rect x="1100" y="0" width="280" height="80" fill="url(#cells)" opacity="0.7"/>
+    </g>
+  </g>
+
+  <g transform="translate(-50, 830)">
+    <!-- Row middle -->
+    <g transform="skewX(-12)">
+      <rect x="100" y="0" width="320" height="100" fill="url(#cells)"/>
+      <rect x="440" y="0" width="320" height="100" fill="url(#cells)"/>
+      <rect x="780" y="0" width="320" height="100" fill="url(#cells)"/>
+      <rect x="1120" y="0" width="320" height="100" fill="url(#cells)"/>
+      <rect x="1460" y="0" width="320" height="100" fill="url(#cells)"/>
+      <!-- Glare -->
+      <rect x="100" y="0" width="320" height="100" fill="url(#panelGlare)"/>
+      <rect x="440" y="0" width="320" height="100" fill="url(#panelGlare)"/>
+      <rect x="780" y="0" width="320" height="100" fill="url(#panelGlare)"/>
+    </g>
+  </g>
+
+  <!-- Hexagonal motif overlay (Aisnerscic logo reference) -->
+  <g transform="translate(150, 150)" opacity="0.12" stroke="white" fill="none" stroke-width="1.5">
+    <path d="M100 0 L173 43 L173 130 L100 173 L27 130 L27 43 Z"/>
+    <path d="M100 30 L150 58 L150 115 L100 143 L50 115 L50 58 Z"/>
+    <path d="M100 60 L130 78 L130 105 L100 123 L70 105 L70 78 Z"/>
+  </g>
+
+  <!-- Power lines silhouette -->
+  <g stroke="#0A1A2E" stroke-width="2" fill="none" opacity="0.8">
+    <line x1="50" y1="780" x2="50" y2="600"/>
+    <line x1="40" y1="620" x2="60" y2="620"/>
+    <line x1="35" y1="640" x2="65" y2="640"/>
+    <line x1="50" y1="600" x2="350" y2="610"/>
+    <line x1="50" y1="615" x2="350" y2="625"/>
+  </g>
+</svg>

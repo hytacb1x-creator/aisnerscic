@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="atelier" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1B3A5C"/>
+      <stop offset="100%" stop-color="#0F2640"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#atelier)"/>
+
+  <!-- Grid floor -->
+  <g stroke="#2A4F7A" stroke-width="1" opacity="0.3">
+    <line x1="0" y1="600" x2="1200" y2="600"/>
+    <line x1="0" y1="650" x2="1200" y2="650"/>
+    <line x1="0" y1="700" x2="1200" y2="700"/>
+    <line x1="0" y1="750" x2="1200" y2="750"/>
+  </g>
+
+  <!-- Industrial lighting from above -->
+  <g opacity="0.15">
+    <ellipse cx="300" cy="200" rx="200" ry="40" fill="#F39200"/>
+    <ellipse cx="600" cy="200" rx="200" ry="40" fill="#F39200"/>
+    <ellipse cx="900" cy="200" rx="200" ry="40" fill="#F39200"/>
+  </g>
+
+  <!-- Hanging lamps -->
+  <g fill="#F39200">
+    <circle cx="300" cy="180" r="15" opacity="0.9"/>
+    <circle cx="600" cy="180" r="15" opacity="0.9"/>
+    <circle cx="900" cy="180" r="15" opacity="0.9"/>
+  </g>
+  <g stroke="#0A1A2E" stroke-width="2">
+    <line x1="300" y1="0" x2="300" y2="170"/>
+    <line x1="600" y1="0" x2="600" y2="170"/>
+    <line x1="900" y1="0" x2="900" y2="170"/>
+  </g>
+
+  <!-- Workbench -->
+  <rect x="200" y="500" width="800" height="20" fill="#2A4F7A"/>
+  <rect x="200" y="520" width="800" height="80" fill="#0A1A2E"/>
+  <rect x="220" y="520" width="20" height="80" fill="#1B3A5C"/>
+  <rect x="960" y="520" width="20" height="80" fill="#1B3A5C"/>
+
+  <!-- Workers silhouettes -->
+  <g fill="#FAFAF7" opacity="0.9">
+    <!-- Worker 1 (left) -->
+    <g transform="translate(330, 380)">
+      <!-- Hard hat -->
+      <ellipse cx="0" cy="0" rx="22" ry="12" fill="#F39200"/>
+      <rect x="-22" y="-2" width="44" height="6" fill="#F39200"/>
+      <!-- Head -->
+      <circle cx="0" cy="20" r="18" fill="#F4F1E8"/>
+      <!-- Body -->
+      <path d="M -25 35 Q -28 80 -25 130 L 25 130 Q 28 80 25 35 Z" fill="#1B3A5C"/>
+      <!-- Vest -->
+      <path d="M -22 50 L -22 100 L -8 100 L -8 50 Z M 8 50 L 8 100 L 22 100 L 22 50 Z" fill="#F39200"/>
+      <!-- Arms -->
+      <rect x="-35" y="50" width="12" height="60" fill="#1B3A5C" rx="6"/>
+      <rect x="23" y="50" width="12" height="60" fill="#1B3A5C" rx="6"/>
+    </g>
+
+    <!-- Worker 2 (center) -->
+    <g transform="translate(620, 360)">
+      <ellipse cx="0" cy="0" rx="22" ry="12" fill="#F39200"/>
+      <rect x="-22" y="-2" width="44" height="6" fill="#F39200"/>
+      <circle cx="0" cy="20" r="18" fill="#F4F1E8"/>
+      <path d="M -28 35 Q -30 85 -28 140 L 28 140 Q 30 85 28 35 Z" fill="#1B3A5C"/>
+      <path d="M -25 50 L -25 105 L -10 105 L -10 50 Z M 10 50 L 10 105 L 25 105 L 25 50 Z" fill="#F39200"/>
+      <rect x="-38" y="50" width="12" height="65" fill="#1B3A5C" rx="6"/>
+      <rect x="26" y="50" width="12" height="65" fill="#1B3A5C" rx="6"/>
+      <!-- Tablet/device -->
+      <rect x="-15" y="100" width="30" height="22" fill="#4FC3F7" stroke="#0A1A2E" stroke-width="1"/>
+    </g>
+
+    <!-- Worker 3 (right) -->
+    <g transform="translate(870, 380)">
+      <ellipse cx="0" cy="0" rx="22" ry="12" fill="#F39200"/>
+      <rect x="-22" y="-2" width="44" height="6" fill="#F39200"/>
+      <circle cx="0" cy="20" r="18" fill="#F4F1E8"/>
+      <path d="M -25 35 Q -28 80 -25 130 L 25 130 Q 28 80 25 35 Z" fill="#1B3A5C"/>
+      <path d="M -22 50 L -22 100 L -8 100 L -8 50 Z M 8 50 L 8 100 L 22 100 L 22 50 Z" fill="#F39200"/>
+      <rect x="-35" y="50" width="12" height="60" fill="#1B3A5C" rx="6"/>
+      <rect x="23" y="50" width="12" height="60" fill="#1B3A5C" rx="6"/>
+    </g>
+  </g>
+
+  <!-- Equipment on bench -->
+  <g fill="#4FC3F7" opacity="0.6">
+    <rect x="250" y="470" width="60" height="30"/>
+    <rect x="450" y="475" width="40" height="25"/>
+    <rect x="800" y="470" width="80" height="30"/>
+  </g>
+
+  <!-- Hex motif -->
+  <g transform="translate(80, 60)" opacity="0.1" stroke="white" fill="none" stroke-width="1.5">
+    <path d="M40 0 L70 17 L70 52 L40 70 L10 52 L10 17 Z"/>
+  </g>
+</svg>

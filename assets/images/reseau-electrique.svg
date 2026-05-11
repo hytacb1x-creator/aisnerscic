@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="dawn" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F39200" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#F4F1E8"/>
+      <stop offset="100%" stop-color="#4FC3F7" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#dawn)"/>
+
+  <!-- Sun -->
+  <circle cx="600" cy="350" r="80" fill="#F39200" opacity="0.5"/>
+  <circle cx="600" cy="350" r="40" fill="#F39200" opacity="0.8"/>
+
+  <!-- Horizon line -->
+  <rect y="600" width="1200" height="200" fill="#1B3A5C" opacity="0.3"/>
+
+  <!-- Pylons (high voltage transmission towers) -->
+  <g stroke="#0F2640" stroke-width="3" fill="none">
+    <!-- Pylon 1 (left, smaller perspective) -->
+    <g transform="translate(200, 0)">
+      <path d="M -30 600 L 0 250 L 30 600"/>
+      <path d="M -30 600 L 30 600"/>
+      <line x1="-25" y1="500" x2="25" y2="500"/>
+      <line x1="-22" y1="450" x2="22" y2="450"/>
+      <line x1="-18" y1="400" x2="18" y2="400"/>
+      <line x1="-15" y1="350" x2="15" y2="350"/>
+      <!-- Cross arms -->
+      <path d="M -50 320 L 50 320"/>
+      <path d="M -45 280 L 45 280"/>
+      <path d="M -40 250 L 40 250"/>
+    </g>
+
+    <!-- Pylon 2 (center, prominent) -->
+    <g transform="translate(600, 0)">
+      <path d="M -50 700 L 0 150 L 50 700"/>
+      <path d="M -50 700 L 50 700"/>
+      <line x1="-45" y1="600" x2="45" y2="600"/>
+      <line x1="-40" y1="500" x2="40" y2="500"/>
+      <line x1="-35" y1="400" x2="35" y2="400"/>
+      <line x1="-30" y1="320" x2="30" y2="320"/>
+      <line x1="-25" y1="260" x2="25" y2="260"/>
+      <!-- Cross arms -->
+      <path d="M -90 220 L 90 220"/>
+      <path d="M -100 180 L 100 180"/>
+      <path d="M -85 150 L 85 150"/>
+      <line x1="-90" y1="220" x2="-90" y2="240"/>
+      <line x1="90" y1="220" x2="90" y2="240"/>
+      <line x1="-100" y1="180" x2="-100" y2="200"/>
+      <line x1="100" y1="180" x2="100" y2="200"/>
+    </g>
+
+    <!-- Pylon 3 (right) -->
+    <g transform="translate(1000, 0)">
+      <path d="M -25 580 L 0 280 L 25 580"/>
+      <path d="M -25 580 L 25 580"/>
+      <line x1="-20" y1="500" x2="20" y2="500"/>
+      <line x1="-17" y1="440" x2="17" y2="440"/>
+      <line x1="-14" y1="380" x2="14" y2="380"/>
+      <path d="M -40 350 L 40 350"/>
+      <path d="M -35 310 L 35 310"/>
+      <path d="M -30 280 L 30 280"/>
+    </g>
+  </g>
+
+  <!-- Power lines (cables hanging in catenary curves) -->
+  <g stroke="#0A1A2E" stroke-width="1.5" fill="none" opacity="0.85">
+    <!-- Set 1 -->
+    <path d="M 150 320 Q 400 380 510 220"/>
+    <path d="M 155 350 Q 400 420 505 260"/>
+    <path d="M 160 380 Q 400 460 500 300"/>
+    <!-- Set 2 (between pylons 2 and 3) -->
+    <path d="M 690 220 Q 850 320 975 280"/>
+    <path d="M 700 260 Q 850 360 980 320"/>
+    <path d="M 710 300 Q 850 400 985 350"/>
+  </g>
+
+  <!-- Birds -->
+  <g stroke="#0A1A2E" stroke-width="1.5" fill="none">
+    <path d="M 350 200 Q 358 195 366 200 Q 374 195 382 200"/>
+    <path d="M 800 250 Q 808 245 816 250 Q 824 245 832 250"/>
+  </g>
+
+  <!-- Hex motif overlay -->
+  <g transform="translate(80, 80)" opacity="0.12" stroke="#1B3A5C" fill="none" stroke-width="2">
+    <path d="M40 0 L70 17 L70 52 L40 70 L10 52 L10 17 Z"/>
+  </g>
+</svg>
